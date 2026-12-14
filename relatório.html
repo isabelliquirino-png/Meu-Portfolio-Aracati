@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+\documentclass[12pt, a4paper]{article}
+
+% ==============================================================================
+% CONFIGURAÇÃO DE PÁGINA E MARGENS — ABNT
+% ==============================================================================
+\usepackage[a4paper, top=3cm, left=3cm, bottom=2cm, right=2cm]{geometry}
+
+% ==============================================================================
+% CODIFICAÇÃO, IDIOMA E FONTE
+% ==============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english, portuguese]{babel}
+\usepackage{newtxtext}
+\usepackage{graphicx}
+\usepackage{url}
+
+% ==============================================================================
+% LISTAS E ESPAÇAMENTO
+% ==============================================================================
+\usepackage{enumitem}
+\setlist[itemize]{label=-}
+
+\usepackage{setspace}
+\usepackage{indentfirst}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+\onehalfspacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+
+% ==============================================================================
+% PAGINAÇÃO
+% ==============================================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\fontsize{10}{12}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ==============================================================================
+% TÍTULOS E SUMÁRIO
+% ==============================================================================
+\usepackage{titlesec}
+
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{0.5em}{}
+\titleformat{name=\section,numberless}[block]{\normalsize\bfseries\filcenter}{}{0pt}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+
+\titlespacing*{\section}{0pt}{0pt}{12pt}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+
+\usepackage[titles]{tocloft}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecfont}{\normalsize\bfseries}
+\renewcommand{\cftsecpagefont}{\normalsize\normalfont}
+
+\usepackage[hidelinks]{hyperref}
+
+\begin{document}
+
+% ==============================================================================
+% CAPA
+% ==============================================================================
+\pagenumbering{alph}
+\pagestyle{empty}
+
+\begin{singlespace}
+\begin{center}
+
+\textbf{ESCOLA ESTADUAL DE EDUCAÇÃO PROFISSIONAL
+PROFESSORA ELSA MARIA PORTO COSTA LIMA}
+
+\vspace{0.4cm}
+
+\textbf{CURSO TÉCNICO EM INFORMÁTICA}
+
+\vspace{1.4cm}
+
+\textbf{ISABELLI SILVA QUIRINO}
+
+\vfill
+
+\textbf{DESENVOLVIMENTO DE UM PORTFÓLIO DIGITAL
+SOBRE A CIDADE DE ARACATI - CEARÁ}
+
+\vfill
+
+Aracati-CE\\
+2026
+
+\end{center}
+\end{singlespace}
+
+\clearpage
+
+% ==============================================================================
+% FOLHA DE ROSTO
+% ==============================================================================
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\thispagestyle{empty}
+
+\begin{singlespace}
+\begin{center}
+
+\textbf{ISABELLI SILVA QUIRINO}
+
+\end{center}
+
+\vfill
+
+\begin{center}
+
+\textbf{DESENVOLVIMENTO DE UM PORTFÓLIO DIGITAL
+SOBRE A CIDADE DE ARACATI - CEARÁ}
+
+\end{center}
+
+\vspace{2cm}
+
+\noindent\hfill
+\begin{minipage}{0.5\textwidth}
+
+\setlength{\parindent}{0pt}
+
+Relatório apresentado ao Curso Técnico em Informática da Escola Estadual de Educação Profissional Professora Elsa Maria Porto Costa Lima, em Aracati-CE, como requisito parcial de avaliação na disciplina de [NOME DA DISCIPLINA].
+
+\vspace{0.8cm}
+
+Professor: Arthur Germano de Oliveira
+
+\end{minipage}
+
+\vfill
+
+\begin{center}
+
+Aracati-CE\\
+2026
+
+\end{center}
+
+\end{singlespace}
+
+\clearpage
+
+% ==============================================================================
+% SUMÁRIO
+% ==============================================================================
+\thispagestyle{empty}
+\renewcommand{\contentsname}{SUMÁRIO}
+
+\begin{singlespace}
+\tableofcontents
+\end{singlespace}
+
+\clearpage
+
+% ==============================================================================
+% ELEMENTOS TEXTUAIS
+% ==============================================================================
+
+\pagestyle{fancy}
+
+% ==============================================================================
+% 1 - INTRODUÇÃO
+% ==============================================================================
+\section{INTRODUÇÃO}
+
+O presente trabalho apresenta o desenvolvimento de um portfólio digital com o tema ``Conhecendo Aracati'', uma cidade localizada no litoral leste do estado do Ceará. O projeto foi desenvolvido com o objetivo de apresentar informações sobre o município, destacando sua história, cultura, pontos turísticos e gastronomia por meio de uma página na internet.
+
+A escolha do tema surgiu da proposta de apresentar a cidade de Aracati de uma maneira criativa e informativa, utilizando os conhecimentos adquiridos no Curso Técnico em Informática. O portfólio busca valorizar as características do município e permitir que os visitantes conheçam um pouco mais sobre suas riquezas culturais e turísticas.
+
+Para a construção do site foram utilizadas três tecnologias fundamentais para o desenvolvimento web: HTML, CSS e JavaScript. Cada uma delas possui uma função específica na criação e no funcionamento da página.
+
+O HTML foi utilizado para organizar os conteúdos, o CSS para desenvolver a aparência visual e o JavaScript para adicionar funcionalidades e interatividade.
+
+O objetivo geral do projeto é desenvolver um portfólio digital informativo sobre a cidade de Aracati, utilizando ferramentas e linguagens de desenvolvimento web.
+
+Como objetivos específicos, destacam-se:
+
+\begin{itemize}
+
+\item Apresentar informações sobre a cidade de Aracati;
+
+\item Divulgar aspectos históricos e culturais do município;
+
+\item Destacar alguns dos principais pontos turísticos;
+
+\item Utilizar imagens para complementar as informações apresentadas;
+
+\item Aplicar conhecimentos de HTML, CSS e JavaScript;
+
+\item Desenvolver uma página organizada, visualmente agradável e de fácil navegação.
+
+\end{itemize}
+
+\clearpage
+
+% ==============================================================================
+% 2 - DESENVOLVIMENTO
+% ==============================================================================
+\section{DESENVOLVIMENTO}
+
+O desenvolvimento do portfólio foi realizado por meio da criação de uma página web utilizando HTML, CSS e JavaScript. O projeto foi organizado em diferentes partes, facilitando a navegação e a apresentação das informações.
+
+A página recebeu o título ``Conhecendo Aracati'' e foi dividida em seções que apresentam diferentes aspectos da cidade.
+
+\subsection{Ferramentas e tecnologias utilizadas}
+
+Para a realização do projeto, foram utilizadas as seguintes tecnologias:
+
+\begin{itemize}
+
+\item \textbf{HTML:} utilizado para estruturar a página, criar títulos, parágrafos, imagens, links, botões e seções.
+
+\item \textbf{CSS:} utilizado para personalizar a aparência do site, definindo cores, tamanhos, espaçamentos, alinhamentos, fontes e efeitos visuais.
+
+\item \textbf{JavaScript:} utilizado para adicionar interatividade à página, permitindo a navegação suave entre as seções e o funcionamento do botão ``Voltar ao topo''.
+
+\item \textbf{Visual Studio Code:} utilizado como editor para escrever, organizar e modificar os códigos do projeto.
+
+\item \textbf{Navegador de internet:} utilizado para visualizar e acompanhar o funcionamento do portfólio durante seu desenvolvimento.
+
+\end{itemize}
+
+\subsection{Estrutura do portfólio em HTML}
+
+O HTML foi responsável pela organização de todo o conteúdo do site. Inicialmente, foi criado um cabeçalho com o nome ``ARACATI - CEARÁ'' e a frase ``Conhecendo nossa cidade!''.
+
+Também foi desenvolvido um menu de navegação com cinco opções: Início, Sobre, História, Turismo e Cultura. Esses links permitem que o visitante acesse diretamente as diferentes partes da página.
+
+O conteúdo principal foi dividido nas seguintes seções:
+
+\begin{itemize}
+
+\item \textbf{Início:} apresenta uma mensagem de boas-vindas e uma imagem de destaque.
+
+\item \textbf{Sobre Aracati:} apresenta informações gerais sobre o município e uma imagem da Igreja Matriz.
+
+\item \textbf{História da cidade:} destaca aspectos históricos relacionados ao comércio, à criação de gado e à navegação no Rio Jaguaribe.
+
+\item \textbf{Pontos turísticos:} apresenta três cartões com informações sobre Canoa Quebrada, Praia de Majorlândia e Centro Histórico.
+
+\item \textbf{Cultura e tradições:} apresenta informações sobre manifestações culturais, músicas, artesanato e festas populares.
+
+\item \textbf{Gastronomia:} destaca características da culinária regional, incluindo peixes, camarões e outros frutos do mar.
+
+\end{itemize}
+
+Ao final da página, foi desenvolvido um rodapé contendo o nome da cidade, uma frase de encerramento e a identificação da aluna, da escola e da turma.
+
+\subsection{Estilização do site com CSS}
+
+O CSS foi utilizado para deixar o portfólio mais organizado e visualmente agradável.
+
+A escolha das cores foi inspirada na identidade visual que representa o projeto. Foram utilizados principalmente o vermelho, o amarelo e tons claros de fundo.
+
+O cabeçalho e o rodapé receberam fundo vermelho, enquanto os títulos principais receberam destaque na cor amarela ou vermelha.
+
+Também foram aplicados recursos como bordas arredondadas, sombras, espaçamentos e efeitos ao passar o cursor sobre os elementos.
+
+Nos cartões turísticos, foi utilizado o recurso \textit{flexbox}, permitindo organizar os cartões de maneira alinhada e adaptar sua disposição conforme o tamanho da tela.
+
+Além disso, foi criada uma configuração responsiva utilizando \textit{media queries}, permitindo que o conteúdo se ajuste melhor em dispositivos com telas menores, como celulares.
+
+\subsection{Funcionalidades desenvolvidas com JavaScript}
+
+O JavaScript foi utilizado para acrescentar funcionalidades ao portfólio, tornando a navegação mais prática.
+
+Uma das funcionalidades desenvolvidas foi o movimento suave entre as seções. Ao clicar nas opções do menu, a página desliza até o conteúdo correspondente, utilizando o método \texttt{scrollIntoView()} com o comportamento \texttt{smooth}.
+
+Outra funcionalidade foi o botão ``Voltar ao topo'', localizado no rodapé. Para isso, foi criada a função \texttt{voltarAoTopo()}, responsável por retornar a página ao início utilizando o método \texttt{window.scrollTo()}.
+
+Também foi adicionada uma mensagem no console do navegador por meio do comando \texttt{console.log()}, indicando que o site foi carregado.
+
+Essas funcionalidades contribuem para tornar a navegação mais simples e melhorar a experiência do visitante.
+
+\subsection{Imagens e recursos visuais}
+
+As imagens foram utilizadas para complementar as informações e tornar o portfólio mais interessante.
+
+Foram adicionadas imagens de paisagens naturais, praias e da Igreja Matriz de Aracati, ajudando a ilustrar os conteúdos apresentados.
+
+As imagens foram inseridas por meio da tag \texttt{<img>} do HTML, utilizando endereços disponíveis na internet.
+
+Também foi utilizado o atributo \texttt{alt}, que apresenta uma descrição da imagem, contribuindo para a acessibilidade da página.
+
+\subsection{Organização e desenvolvimento do projeto}
+
+O desenvolvimento do portfólio foi realizado em etapas.
+
+Primeiramente, foi definido o tema e organizado o conteúdo que seria apresentado. Em seguida, foi criada a estrutura HTML, com o cabeçalho, o menu de navegação, as seções informativas e o rodapé.
+
+Depois, foi realizada a estilização utilizando CSS, com a definição das cores, fontes, imagens, cartões e ajustes para diferentes tamanhos de tela.
+
+Por último, foram adicionadas as funcionalidades em JavaScript, incluindo a navegação suave e o botão de retorno ao início.
+
+Durante o desenvolvimento, o código foi organizado com comentários para facilitar a identificação das partes e a compreensão de suas funções.
+
+O resultado foi um portfólio digital que reúne informações sobre Aracati em uma única página, utilizando recursos de desenvolvimento web.
+
+\clearpage
+
+% ==============================================================================
+% 3 - CONCLUSÃO
+% ==============================================================================
+\section{CONCLUSÃO}
+
+A realização deste projeto possibilitou colocar em prática os conhecimentos adquiridos no Curso Técnico em Informática, principalmente na área de desenvolvimento web.
+
+Por meio da construção do portfólio ``Conhecendo Aracati'', foi possível compreender melhor a importância das linguagens HTML, CSS e JavaScript na criação de páginas para a internet.
+
+O HTML permitiu organizar as informações, o CSS contribuiu para a apresentação visual do site e o JavaScript possibilitou adicionar funcionalidades que facilitam a navegação.
+
+Além do aprendizado técnico, o projeto também permitiu apresentar aspectos importantes da cidade de Aracati, valorizando sua história, cultura, pontos turísticos e gastronomia.
+
+Os objetivos propostos foram alcançados por meio da criação de uma página informativa, organizada e com recursos de navegação.
+
+Conclui-se que o desenvolvimento do portfólio foi uma experiência importante para ampliar os conhecimentos na área de informática e compreender, na prática, como funciona a criação de um site.
+
+Como possibilidade de melhorias futuras, o projeto poderá receber novas imagens, mais informações sobre a cidade, outras páginas e funcionalidades que tornem a experiência dos visitantes ainda melhor.
+
+\clearpage
+
+% ==============================================================================
+% REFERÊNCIAS
+% ==============================================================================
+\renewcommand{\refname}{REFERÊNCIAS}
+\phantomsection
+\addcontentsline{toc}{section}{REFERÊNCIAS}
+
+\begin{singlespace}
+\raggedright
+
+UNSPLASH. Imagens utilizadas na composição do portfólio. Disponível em:
+\url{https://unsplash.com/}. Acesso em: 13 dez. 2026.
+
+WIKIMEDIA COMMONS. Imagem da Igreja Matriz de Aracati. Disponível em:
+\url{https://commons.wikimedia.org/}. Acesso em: 13 dez. 2026.
+
+\end{singlespace}
+
+\end{document}
+``` 

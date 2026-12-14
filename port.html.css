@@ -1,0 +1,646 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <!-- Define a codificação para aceitar acentos e caracteres especiais -->
+    <meta charset="UTF-8">
+
+    <!-- Permite que o site se adapte a celulares e computadores -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Define o título que aparece na aba do navegador -->
+    <title>Aracati - Ceará</title>
+
+
+    <!-- ================= CSS: ESTILIZAÇÃO DO SITE ================= -->
+
+    <style>
+
+        /* CONFIGURAÇÃO GERAL */
+
+        /* Aplica configurações básicas em todos os elementos */
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        /* Define a aparência geral da página */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-color: #f7f7f7;
+        }
+
+
+        /* CABEÇALHO */
+
+        /* Define a imagem de fundo e o tamanho da página inicial */
+        .inicio {
+            height: 600px;
+
+            /* Coloca uma camada escura sobre a fotografia */
+            background-image:
+                linear-gradient(rgba(0,0,0,0.35),
+                rgba(0,0,0,0.45)),
+                url("imagens/canoa.jpg");
+
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+
+        /* MENU DE NAVEGAÇÃO */
+
+        /* Organiza o nome da cidade e os links do menu */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: rgba(0,0,0,0.25);
+        }
+
+        /* Estiliza o nome Aracati */
+        nav h2 {
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        /* Define a aparência dos links */
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-weight: bold;
+        }
+
+        /* Muda a cor do link quando o cursor passa sobre ele */
+        .menu a:hover {
+            color: #ffd166;
+        }
+
+
+        /* TÍTULO PRINCIPAL */
+
+        /* Centraliza o título e o texto da página inicial */
+        .titulo {
+            text-align: center;
+            padding-top: 150px;
+        }
+
+        /* Define o tamanho do título principal */
+        .titulo h1 {
+            font-size: 70px;
+            margin: 0;
+        }
+
+        /* Define o tamanho do texto abaixo do título */
+        .titulo p {
+            font-size: 22px;
+        }
+
+
+        /* BOTÃO */
+
+        /* Estiliza o botão de conhecer Aracati */
+        .botao {
+            display: inline-block;
+            background-color: #ffd166;
+            color: #333;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* Muda a cor do botão ao passar o cursor */
+        .botao:hover {
+            background-color: white;
+        }
+
+
+        /* SEÇÕES */
+
+        /* Define largura, margem e espaçamento das seções */
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 70px 30px;
+        }
+
+        /* Estiliza os títulos das seções */
+        section h2 {
+            color: #087e8b;
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        /* Define o tamanho e o espaçamento dos parágrafos */
+        section p {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+
+        /* CONTEÚDO COM IMAGEM */
+
+        /* Organiza o texto e a imagem lado a lado */
+        .conteudo {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* Permite que o texto ocupe o espaço disponível */
+        .conteudo div {
+            flex: 1;
+        }
+
+        /* Define o tamanho e a aparência da imagem */
+        .conteudo img {
+            width: 45%;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px #aaa;
+        }
+
+
+        /* FUNDO ALTERNATIVO */
+
+        /* Destaca algumas seções com uma cor de fundo diferente */
+        .fundo {
+            max-width: none;
+            background-color: #e8f5f7;
+            padding-left: 10%;
+            padding-right: 10%;
+        }
+
+
+        /* CARDS */
+
+        /* Organiza os cartões dos pontos turísticos */
+        .cards {
+            display: flex;
+            gap: 25px;
+        }
+
+        /* Define a aparência de cada cartão */
+        .card {
+            background-color: white;
+            flex: 1;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #ccc;
+            transition: 0.3s;
+        }
+
+        /* Levanta o cartão quando o cursor passa sobre ele */
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        /* Define o tamanho das imagens dos cartões */
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        /* Adiciona espaçamento aos textos dos cartões */
+        .card h3,
+        .card p {
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+
+        /* Define a cor dos títulos dos cartões */
+        .card h3 {
+            color: #087e8b;
+        }
+
+
+        /* NATUREZA */
+
+        /* Organiza os blocos sobre as belezas naturais */
+        .natureza {
+            display: flex;
+            gap: 25px;
+        }
+
+        /* Define a aparência dos blocos */
+        .natureza div {
+            flex: 1;
+            background-color: #e8f5f7;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        /* Define a cor dos títulos */
+        .natureza h3 {
+            color: #087e8b;
+        }
+
+
+        /* GALERIA */
+
+        /* Organiza as fotografias da galeria */
+        .galeria {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        /* Define o tamanho e a aparência das fotografias */
+        .galeria img {
+            width: 30%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        /* Aumenta um pouco a imagem ao passar o cursor */
+        .galeria img:hover {
+            transform: scale(1.04);
+        }
+
+
+        /* CONCLUSÃO */
+
+        /* Destaca a mensagem final do site */
+        .final {
+            text-align: center;
+            background-color: #087e8b;
+            color: white;
+            max-width: none;
+        }
+
+        /* Deixa o título da conclusão branco */
+        .final h2 {
+            color: white;
+        }
+
+
+        /* RODAPÉ */
+
+        /* Define a aparência da parte final do site */
+        footer {
+            background-color: #053b44;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Destaca o título do rodapé */
+        footer h3 {
+            color: #ffd166;
+        }
+
+
+        /* RESPONSIVIDADE */
+
+        /* Adapta o site para telas menores, como celulares */
+        @media (max-width: 700px) {
+
+            /* Organiza o menu em telas menores */
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            /* Ajusta o tamanho dos links */
+            .menu a {
+                margin-left: 8px;
+                font-size: 13px;
+            }
+
+            /* Diminui o título principal */
+            .titulo h1 {
+                font-size: 45px;
+            }
+
+            /* Coloca os conteúdos um abaixo do outro */
+            .conteudo,
+            .cards,
+            .natureza,
+            .galeria {
+                flex-direction: column;
+            }
+
+            /* Faz as imagens ocuparem toda a largura */
+            .conteudo img,
+            .galeria img,
+            .card {
+                width: 100%;
+            }
+        }
+
+    <style
+
+</head>
+
+
+<body>
+
+    <!-- ================= CABEÇALHO ================= -->
+
+    <header class="inicio">
+
+        <!-- MENU PRINCIPAL DO SITE -->
+        <nav>
+
+            <h2>Aracati</h2>
+
+            <!-- Links que levam às seções da página -->
+            <div class="menu">
+                <a href="#sobre">Sobre</a>
+                <a href="#historia">História</a>
+                <a href="#turismo">Turismo</a>
+                <a href="#cultura">Cultura</a>
+                <a href="#galeria">Galeria</a>
+            </div>
+
+        </nav>
+
+
+        <!-- TÍTULO E APRESENTAÇÃO INICIAL -->
+        <div class="titulo">
+
+            <h1>Aracati</h1>
+
+            <p>
+                História, cultura e belezas do litoral cearense.
+            </p>
+
+            <!-- Botão que direciona para a seção sobre -->
+            <a href="#sobre" class="botao">Conheça Aracati</a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= SOBRE A CIDADE ================= -->
+
+    <section id="sobre">
+
+        <!-- Título da seção -->
+        <h2>Conheça Aracati</h2>
+
+        <!-- Organiza o texto e a fotografia lado a lado -->
+        <div class="conteudo">
+
+            <div>
+
+                <p>
+                    Aracati é um município localizado no litoral leste
+                    do estado do Ceará. A cidade é conhecida por sua
+                    história, cultura e pelas belas paisagens naturais.
+                </p>
+
+                <p>
+                    Entre seus principais destaques está Canoa Quebrada,
+                    um dos destinos turísticos mais conhecidos do Ceará.
+                </p>
+
+                <p>
+                    Aracati reúne praias, falésias, dunas, construções
+                    históricas e diversas manifestações culturais.
+                </p>
+
+            </div>
+
+            <!-- Fotografia de Canoa Quebrada -->
+            <img src="imagens/canoa.jpg" alt="Praia de Canoa Quebrada">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= HISTÓRIA ================= -->
+
+    <section id="historia" class="fundo">
+
+        <h2>História de Aracati</h2>
+
+        <p>
+            A história de Aracati está relacionada ao desenvolvimento
+            do comércio e à sua localização próxima ao Rio Jaguaribe.
+            Durante o crescimento da cidade, o comércio de produtos
+            como carne e couro teve grande importância.
+        </p>
+
+        <p>
+            Atualmente, Aracati preserva parte de sua história por meio
+            de suas construções antigas, igrejas, praças e outros
+            espaços que fazem parte do patrimônio cultural do município.
+        </p>
+
+    </section>
+
+
+    <!-- ================= TURISMO ================= -->
+
+    <section id="turismo">
+
+        <h2>Principais pontos turísticos</h2>
+
+        <!-- Área que reúne os cartões turísticos -->
+        <div class="cards">
+
+
+            <!-- PRIMEIRO CARTÃO: CANOA QUEBRADA -->
+
+            <div class="card">
+
+                <img src="imagens/canoa.jpg" alt="Canoa Quebrada">
+
+                <h3>Canoa Quebrada</h3>
+
+                <p>
+                    Famosa pelas falésias, dunas, praias e paisagens
+                    que atraem visitantes de diferentes lugares.
+                </p>
+
+            </div>
+
+
+            <!-- SEGUNDO CARTÃO: DUNAS -->
+
+            <div class="card">
+
+                <img src="imagens/dunas.jpg" alt="Dunas de Canoa Quebrada">
+
+                <h3>Dunas</h3>
+
+                <p>
+                    As dunas fazem parte da paisagem natural de Canoa
+                    Quebrada e são um dos elementos marcantes da região.
+                </p>
+
+            </div>
+
+
+            <!-- TERCEIRO CARTÃO: CENTRO HISTÓRICO -->
+
+            <div class="card">
+
+                <img src="imagens/centro.jpg" alt="Centro histórico de Aracati">
+
+                <h3>Centro Histórico</h3>
+
+                <p>
+                    Possui construções antigas que ajudam a preservar
+                    a memória e a história de Aracati.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CULTURA ================= -->
+
+    <section id="cultura" class="fundo">
+
+        <h2>Cultura</h2>
+
+        <p>
+            A cultura de Aracati é formada por diferentes
+            tradições e manifestações populares.
+        </p>
+
+        <p>
+            As festas religiosas, celebrações populares,
+            música, dança e outras manifestações fazem parte
+            da identidade cultural da cidade.
+        </p>
+
+        <p>
+            O Carnaval de Aracati também possui destaque,
+            atraindo moradores e visitantes durante o período
+            de festas.
+        </p>
+
+    </section>
+
+
+    <!-- ================= BELEZAS NATURAIS ================= -->
+
+    <section id="natureza">
+
+        <h2>Belezas naturais</h2>
+
+        <!-- Blocos informativos sobre a natureza da região -->
+        <div class="natureza">
+
+
+            <!-- BLOCO SOBRE AS PRAIAS -->
+
+            <div>
+
+                <h3>🌊 Praias</h3>
+
+                <p>
+                    Aracati possui belas praias, com destaque para
+                    Canoa Quebrada e Majorlândia.
+                </p>
+
+            </div>
+
+
+            <!-- BLOCO SOBRE AS FALÉSIAS E DUNAS -->
+
+            <div>
+
+                <h3>🏜️ Falésias e dunas</h3>
+
+                <p>
+                    As falésias e dunas formam paisagens características
+                    do litoral da região.
+                </p>
+
+            </div>
+
+
+            <!-- BLOCO SOBRE AS PAISAGENS -->
+
+            <div>
+
+                <h3>🌴 Paisagens</h3>
+
+                <p>
+                    A combinação entre mar, areia, dunas e vegetação
+                    torna a paisagem de Aracati muito especial.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= GALERIA ================= -->
+
+    <section id="galeria" class="fundo">
+
+        <h2>Galeria</h2>
+
+        <!-- Área que apresenta as fotografias da cidade -->
+        <div class="galeria">
+
+            <img src="imagens/canoa.jpg" alt="Canoa Quebrada">
+
+            <img src="imagens/dunas.jpg" alt="Dunas">
+
+            <img src="imagens/centro.jpg" alt="Centro histórico de Aracati">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONCLUSÃO ================= -->
+
+    <section class="final">
+
+        <h2>Aracati: uma cidade para conhecer</h2>
+
+        <p>
+            Aracati é um município que reúne história, cultura e
+            belezas naturais. Conhecer a cidade é também conhecer
+            uma parte importante da identidade do Ceará.
+        </p>
+
+    </section>
+
+
+    <!-- ================= RODAPÉ ================= -->
+
+    <footer>
+
+        <h3>Aracati - Ceará</h3>
+
+        <p>
+            Portfólio desenvolvido para a disciplina de Informática.
+        </p>
+
+        <p>
+            1º ano do Ensino Médio
+        </p>
+
+    </footer>
+
+
+</body>
+</html>

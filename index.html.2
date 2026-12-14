@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html Lang="pt-br">
+<head>
+    <!--01-Configurações da página-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecendo Aracati</title>
+
+    <!--02-CSS:Estilização do site-->
+    <style>
+
+        /* 01 - Configuração geral */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        /* 02 - Estilo da página */
+        body {
+            font-family:Arial, sans-serif;
+            background-color: #fffaf0;
+            color:#333;
+        }
+
+        /* 03 - Cabeçalho */
+        header {
+            background-color:#c92020;
+            color:white;
+            text-align:center;
+            padding: 25px;
+        }
+
+        /* 04 - Titulo do cabeçalho */
+        header h1 {
+            color:#ffdf32;
+            font-size: 35px;
+            margin-bottom: 10px;       
+        }
+
+        /* 05 - Menu de navegação */
+        nav {
+            margin-top: 20px;
+        }
+
+        /* 06 - Links do menu */
+        nav a {
+            color:white;
+            text-decoration:none;
+            margin:12px;
+            font-weight:bold;
+        }
+
+        /* 07 - Efeito do menu */
+        nav a:hover {
+            color:#ffdf32;
+        }
+
+        /* -8 - Parte inicial */
+        .inicio {
+            display:flex;
+            align-items:center;
+            justify-content:space-around;
+            padding:50px;
+            gap:30px;
+            background-color:#fff0bd;
+        }
+
+        /* 09 - Título inicial */
+        .inicio h2 {
+            color:#c92020;
+            font-size:32px;
+            margin-bottom:15px;
+        }
+
+        /* 10 - Texto inicial */
+        .inicio p {
+            max-width:450px;
+            line-height:1.7;
+        }
+
+        /* 11 - Imagem inicial */
+        .inicio img {
+            width:45%;
+            height:280px;
+            object-fit:cover;
+            border-radius:12px;
+        }
+        
+        /* 12 - Botão */
+        .botao {
+            display:inline-block;
+            background-color:#c92020;
+            color:white;
+            padding:10px 20px;
+            margin-top:20px;
+            border-radius:8px;
+            text-decoration:none;
+        }
+
+        /* 13 - Efeito do botão */
+        .botao:hover {
+            background-color:#941515;
+        }
+
+        /* 14 - Seções */
+        .secao {
+            padding:50px 8%;
+            text-align:center;
+        }
+
+        /* 15 - Títulos das seçõçes */
+        .secao h2 {
+            color:#c92020;
+            font-size:30px;
+            margin-bottom:20px;
+        }
+
+        /* 16 - Textos das seções */
+        .secao p {
+            max-width: 800px;
+            margin:15px auto;
+            line-height:1.7;
+        }
+
+        /* 17 - Imagem da seção */
+        .secao > img {
+            width: 60%;
+            height: 300px;
+            object-fit:cover;
+            margin-top:20px;
+            border-radius:10px;
+        }
+
+        /* 18 - Fundo da história */
+        .historia {
+            background-color:#fff0bd;
+        }
+
+        /* 19 - Cartões turísticos */
+        .cartoes {
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:25px;
+        }
+
+        /* 20 - Estilo dos cartões */
+        .card {
+            background-color:white;
+            width:280px;
+            border-radius:10px;
+            overflow:hidden;
+            border-bottom:5px solid #ffdf32;
+            box-shadow:0 4px 10px #00000020;
+            transition:0.3s;
+        }
+
+        /* 21 - Efeito dos cartões */
+        .card:hover {
+            transform:translateY(-8px);
+        }
+
+        /* 22 - Imagens dos cartões */
+        .card img {
+            width:100%;
+            height:180px;
+            object-fit:cover;
+        }
+
+        /* 23 - Título dos cartões */
+        .card h3 {
+            color:#c92020;
+            margin: 15px;
+        }
+
+        /* 24 - Textos dos cartões */
+        .card p {
+            padding:0 15px 20px;
+        }
+
+        /* 25 - Fundo da cultura */
+        .cultura {
+            background-color:#fff0bd;
+        }
+
+        /* 26 - Rodapé */
+        footer {
+            background-color:#c92020;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        /* 27 - Botão do redapé */
+        footer button {
+            background-color:#ffdf32;
+            color:#333;
+            border:none;
+            padding: 12px 20px;
+            margin-top:15px;
+            border-radius:8px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        /* 28 - Efeito do botão do rodapé */
+        footer button:hover {
+            background-color: white;
+        }
+
+        /* 29 - Ajustes para celulares */  
+        @media (max-width:768px) {
+             
+            .inicio {
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .inicio img {
+                width:100%;
+            }
+
+            .secao > img {
+                width:100%;
+            }
+
+            nav a {
+                display:inline-block;
+                margin:7px;
+            }
+       }   
+  
+   </style>
+</head>
+
+<body>
+
+    <!-- 03 -Cabeçalho -->
+     <header>
+        <h1>ARACATI - CEARÁ</h1>
+        <p>Conhecendo nossa cidade!</p>
+
+        <! -- 04 - Menu de navegação -- >
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#historia">História</a>
+            <a href="#turismo">Turismo</a>
+            <a href="#cultura">Cultura</a>
+        </nav>
+    </header>
+
+    <!-- 05 - Parte inicial do site -->
+     <section id="inicio" class="inicio">
+
+        <div>
+            <h2>Bem-vindo a Aracati!</h2>
+
+            <p>
+                Aracati é uma cidade localizada no litoral
+                leste do Ceará. É conhecida por suas belas
+                prais, sua história e sua cultura.
+            </p>
+
+            <a href="#sobre" class="botao">Saiba mais</a>
+        </div>
+
+        <!-- 06 - Foto de destaque -->
+         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+              alt="Paisagem de praia em Aracati">
+        
+     </section>
+
+     <!-- 07 - Sobre a cidade -->
+      <section id="sobre" class="secao">
+
+        <h2>Sobre Aracati</h2>
+
+        <p>
+            Aracati é um município do estado do Ceará. 
+            A cidade possui uma grande importância para
+            a história cearense e recebe visitantes por
+            causa de suas prais e atrações turísticas.
+        </p>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Igreja_Matriz_de_Aracati_02.jpg"
+             alt="Igreja Matriz de Aracati">
+
+      </section>
+
+      <!-- 08 - História da cidade -->
+       <section id="historia" class="secao historia">
+
+        <h2>História da cidade</h2>
+
+        <p>
+            Aracati possui uma história muito importante.
+            Seu desenvolvimento foi marcado prlo comércio,
+            pela criação de gado e pela navegação no 
+            Rio Jaguaribe.
+        </p>
+
+        <p>
+            Atualmente, a cidade conserva construções 
+            antigas, igrejas e casarões que representam 
+            sua história.
+        </p>
+
+    </section>
+
+    <!-- 09 - Cultura da cidade -->
+     <section id="turismo" class="secao">
+
+        <h2>Pontos Turísticos</h2>
+
+        <div class="cartoes">
+
+            <!-- Primeiro ponto turístico -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                     alt="Praia">
+
+                     <h3>Canoa Quebrada</h3>
+
+                     <p>
+                        Conhecida por suas falésias e belas 
+                        paisagens naturais. 
+                     </p>
+
+            </div>
+
+            <!-- Segundo ponto turístico -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda"
+                alt="Paisagem natural">
+
+                <h3>Praia de Majorlândia</h3>
+
+                <p>
+                    Uma praia conhecida por sua beleza 
+                    e tranquilidade. 
+                </p>
+
+            </div>
+
+            <!-- Terceiro ponto turístico -->
+            <div class="card">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Igreja_Matriz_de_Aracati_02.jpg"
+                alt="Igreja histórica">
+
+                <h3>Centro Histórico</h3>
+
+                <p>
+                    Possui casarões e construções que 
+                    preservam a história da cidade.
+                </p>
+
+            </div>
+
+        </div>
+
+     </section>
+
+     <!-- 10 - Cultura da cidade -->
+      <section id="cultura" class="secao cultura">
+
+        <h2>Cultura e Tradições</h2>
+
+        <p>
+            Aracati possui uma cultura rica. com festas,
+            músicas, manifestações religiosas,  artesanato 
+            e tradições populares.
+        </p>
+
+        <p>
+            O Carnaval também é uma das festas mais 
+            conhecidas do município. 
+        </p>
+
+    </section>
+
+    <!-- 11 - Gastronomia -->
+    <section class="secao gastronomia">
+
+        <h2>Gastronomia</h2>
+
+        <p>
+           A culinária da região possui influência 
+           nordestina e litorânea. Entre os alimentos 
+           encontrados estão peixes, camarões e outros 
+           frutos do mar.
+        </p>
+
+    </section>
+
+    <!-- 12 - Rodapé -->
+     <footer>
+
+        <h2>Aracati - Ceará</h2>
+
+        <p>Uma cidade cheia de histórias e encantos!</p>
+
+        <p>Trabalho escolar -  1º ano do Ensino Médio</p>
+
+        <!-- 13 - Botão de voltar ao inicio -->
+         <button onclick="voltarAoTopo()">
+            Voltar ao topo
+         </button>
+
+     </footer>
+
+     <!-- 14 - JavaScript: Função do botão -->
+      <script>
+            // 04 - Movimento suave
+                behavior: "smooth"
+
+            });
+
+        }
+
+        // 05 - Mensagem no console
+        console.log("Bem-vindo ao site de Aracati");
+
+      </script>
+
+</body>
+</html>
+        // 01 - Função para voltar ao topo
+        function voltarAoTopo() {
+
+            // 02 - Faz a página subir suavemente 
+            window.scrollTo({
+
+                // 03 - Posição inicial
+                top:0,
